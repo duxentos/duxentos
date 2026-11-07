@@ -17,8 +17,11 @@ Currently building ClinTempo.
 ✉️ University of Waterloo email - a772khan@uwaterloo.ca<br>
 
 I'm currently learning:<br>
-🧠 Hardware electronics using arduino (ECE198)<br>
+🧠 Design studio (ECE198)<br>
 🧠 Linear algebra (MATH115)<br>
+🧠 Calculus 1 (MATH117)<br>
+🧠 Classical mechanics (ECE105)<br>
+🧠 Fundamentals of programming (ECE150)<br>
 
 👥 I'm looking to collaborate on Hardware and software based projects e.g ESP32, Arduino<br>
 📱 If you are looking to connect to me, click the icons on the 'socials' section
