@@ -2,11 +2,13 @@
 
 ## Computer Engineer
 
-I am a first year Computer Engineer studying at the University of Waterloo with a medicine background and open to make hardware based projects regarding medical robotics.
+I am a first year Computer Engineer studying at the University of Waterloo with an interest in medical robotics, machine learning, firmware, and embedded systems.
 
-Currently seeking co-op in Hardware, Software, IT (information technology) and firmware.
+Currently seeking co-op in Hardware, Software, Project management, IT (information technology) and firmware.
 
-Many of my projects involve hardware restoration and repairing products.
+Many of my projects involves hardware restoration and clinical based software.
+
+Currently building ClinTempo. 
 
 </p>🌍 I'm based in Milton and Waterloo, Ontario<br>
 ✉️ Personal email - azaan-khan@hotmail.com<br>
