@@ -4,6 +4,8 @@
 
 I am a first year Computer Engineer studying at the University of Waterloo with an interest in medical robotics, machine learning, firmware, and embedded systems.
 
+Firmware developer and Electrical design member @ Waterloo BioMechatronics 
+
 Currently seeking co-op in Hardware, Software, Project management, IT (information technology) and firmware.
 
 Many of my projects involves hardware restoration and clinical based software.
